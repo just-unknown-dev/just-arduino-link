@@ -1,0 +1,26 @@
+# Run with `dart run ffigen --config ffigen.yaml`.
+name: JustArduinoLinkBindings
+description: |
+  Bindings for the Just Arduino Link native library.
+  
+  This library provides:
+  - COBS (Consistent Overhead Byte Stuffing) encoding/decoding
+  - Serial port management via libserialport (desktop platforms)
+  - USB device access on Android (via FD passthrough)
+  - BLE communication on iOS
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: 'lib/just_arduino_link_bindings_generated.dart'
+headers:
+  entry-points:
+    - 'src/just_arduino_link.h'
+  include-directives:
+    - 'src/just_arduino_link.h'
+ffi-native:
+  asset-id: 'package:just_arduino_link/just_arduino_link_bindings_generated.dart'
+preamble: |
+  // Auto-generated FFI bindings for Just Arduino Link
+  // Do not manually edit this file.
+comments:
+  style: any
+  length: full

@@ -1,0 +1,35 @@
+name: just_arduino_link
+description: "High-performance Flutter package for zero-latency Arduino communication via Dart FFI and C++ backend with COBS protocol."
+version: 0.0.1
+homepage: https://github.com/just-unknown-dev/just-arduino-link
+repository: https://github.com/just-unknown-dev/just-arduino-link
+issue_tracker: https://github.com/just-unknown-dev/just-arduino-link/issues
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  code_assets: ^1.0.0
+  ffi: ^2.1.4
+  flutter:
+    sdk: flutter
+  hooks: ^1.0.0
+  logging: ^1.3.0
+  native_toolchain_c: ^0.17.4
+
+dev_dependencies:
+  ffigen: ^20.1.1
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  test: ^1.28.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.justarduino.link
+        pluginClass: JustArduinoLinkPlugin
+      ios:
+        pluginClass: JustArduinoLinkPlugin
